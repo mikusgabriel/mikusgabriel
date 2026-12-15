@@ -8,8 +8,8 @@
 
 
 
-
+### Contact me
 
 - Email: gabriel.mikus11@gmail.com  
 - LinkedIn: [linkedin.com/in/gabriel-mikus-728a2326b](https://www.linkedin.com/in/gabriel-mikus-728a2326b/)
----
+
